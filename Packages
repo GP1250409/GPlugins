@@ -171,7 +171,7 @@ SHA1: 7a78a0ddef9a3f84a9fcfa77745fee44cb12e06d
 SHA256: 61e9b851ae06be74c21ffc716514fb11fbf4dc2c0931f0a688e2c138e3403950
 
 Package: com.gonepaul.swiptermkeybar
-Version: 0.1.0
+Version: 0.1.1
 Architecture: iphoneos-arm64e
 Maintainer: Paul Huang
 Name: Swipterm KeyBar (RootHide)
@@ -180,14 +180,14 @@ Depends: firmware (>= 16.0), ellekit | mobilesubstrate
 Conflicts: com.gonepaul.swiptermkeybar.rootless
 Description: Native Swipterm TestFlight accessory bar with Fn/F1-F12 and matched dark-mode keycaps.
 Homepage: https://gp1250409.github.io/GPlugins/swipterm-keybar.html
-Filename: ./SwiptermKeyBar_0.1.0_iphoneos-arm64e-roothide.deb
-Size: 24596
-MD5sum: 0d23906e367bae6a6f955e1f17c4e631
-SHA1: 09b5488709f152ca2b47e2da30e12daa0fb4786e
-SHA256: ffb3ef8b12bfea3f33228091c3a69bcb365e59b86b301ff3a7d4abb0761c4bad
+Filename: ./SwiptermKeyBar_0.1.1_iphoneos-arm64e-roothide.deb
+Size: 25076
+MD5sum: 0a2a8eb58c3a4c97e98160888bba2282
+SHA1: 10a54f4ac28e916f65c10641209475ef53c59c06
+SHA256: 55ef7e33a76e5ffd437b1d1c99d75dc6f8f9a6782970a8efbfd0d11420cca139
 
 Package: com.gonepaul.swiptermkeybar.rootless
-Version: 0.1.0
+Version: 0.1.1
 Architecture: iphoneos-arm64
 Maintainer: Paul Huang
 Name: Swipterm KeyBar (Rootless)
@@ -196,8 +196,8 @@ Depends: firmware (>= 16.0), ellekit | mobilesubstrate
 Conflicts: com.gonepaul.swiptermkeybar
 Description: Native Swipterm TestFlight accessory bar with Fn/F1-F12 and matched dark-mode keycaps.
 Homepage: https://gp1250409.github.io/GPlugins/swipterm-keybar.html
-Filename: ./SwiptermKeyBar_0.1.0_iphoneos-arm64-rootless.deb
-Size: 24536
-MD5sum: 6bbdcb2f4b5332a7698cc74dc1c23a25
-SHA1: 1ad8d7f02762d23a1735396cfe94328ecbcc2de6
-SHA256: 71a0dcdbe40368970e28920c6dcdc30b59778e36d16f4dbf88af53cd01021d5b
+Filename: ./SwiptermKeyBar_0.1.1_iphoneos-arm64-rootless.deb
+Size: 25020
+MD5sum: 547e46b852395b9ef9a9f0cedf7e8a47
+SHA1: b1b5319502b349933a4f4112fb3902d1ae2f17b2
+SHA256: 691259d6944ddbf80925651ab066981b82c2440d596348e85e582917d3bd0182
