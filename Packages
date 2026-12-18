@@ -201,3 +201,21 @@ Size: 25020
 MD5sum: 547e46b852395b9ef9a9f0cedf7e8a47
 SHA1: b1b5319502b349933a4f4112fb3902d1ae2f17b2
 SHA256: 691259d6944ddbf80925651ab066981b82c2440d596348e85e582917d3bd0182
+
+Package: cn.llld.biaoji
+Name: 截图标记 SF3 (RootHide)
+Version: 1.3-1sf3
+Architecture: iphoneos-arm64e
+Author: 来了老弟 X: h_h_x_t
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Installed-Size: 128
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, rootless-compat, com.jontelang.snapper3
+Description: Snapper 3 截图标记 1.3 非官方修改版。截图面板与操作管理统一使用 SF Symbols Light，管理图标按生成时的系统外观取色。仅限 RootHide。
+Homepage: https://gp1250409.github.io/GPlugins/biaoji-sf3.html
+Depiction: https://gp1250409.github.io/GPlugins/biaoji-sf3.html
+Filename: ./Biaoji_1.3-1sf3_iphoneos-arm64e-roothide.deb
+Size: 26472
+MD5sum: f4d388540cef5bbc5805cf67727ea513
+SHA1: 82b117cf3060dca7aeb870cd615cd40a91140850
+SHA256: 4408834882922e2cac826a654adf9c8212067d30ed567c6bd4c5cead97ca0aea
