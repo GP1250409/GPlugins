@@ -219,3 +219,21 @@ Size: 29196
 MD5sum: ed187768daab3bf6c1c3836c68541b69
 SHA1: e1ba54771ca2541a39599f6b087919d3e8f39242
 SHA256: 934efb0cf86cf3342539ff653748c2f8e0eff6762b2da6b6b85a5b77c4aeb4da
+
+Package: cc.gonepaul.githubcompat
+Name: GitHubCompat (RootHide)
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Author: Paul Huang
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit | mobilesubstrate, rootless-compat
+Installed-Size: 108
+Description: 为 iOS 16 Safari 和 MinisMod 补齐 GitHub 仓库页所需的 WebKit 接口，处理登录后出现的前端 500 错误页。仅 RootHide，首版待宿主实测。
+Homepage: https://gp1250409.github.io/GPlugins/githubcompat.html
+Depiction: https://gp1250409.github.io/GPlugins/githubcompat.html
+Filename: ./GitHubCompat_1.0.0_iphoneos-arm64e-roothide.deb
+Size: 4960
+MD5sum: 7ebb925ff85bd915ae4bd6736b47813a
+SHA1: 526e6ef8fac639c8548cd34e2d286927f5114adc
+SHA256: 6bc136ff2aea6bdc3c063d0b43fd6dc2f28d92973c06451310e47366f03e3623
