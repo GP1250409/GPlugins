@@ -222,21 +222,21 @@ SHA256: 934efb0cf86cf3342539ff653748c2f8e0eff6762b2da6b6b85a5b77c4aeb4da
 
 Package: cc.gonepaul.githubcompat
 Name: GitHubCompat (RootHide)
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64e
 Author: Paul Huang
 Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
 Section: Tweaks
 Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit | mobilesubstrate, rootless-compat
 Installed-Size: 108
-Description: 为 iOS 16 Safari、MinisMod、Chrome、Edge、Firefox 和 Brave 补齐 GitHub 仓库页所需的 WebKit 接口，处理登录后出现的前端 500 错误页。仅 RootHide，新增浏览器待实测。
+Description: 为 iOS 16 Safari、MinisMod、Minis Bot、Chrome、Edge、Firefox 和 Brave 补齐 GitHub 仓库页所需的 WebKit 接口，处理登录后出现的前端 500 错误页。仅 RootHide，Minis Bot待实测。
 Homepage: https://gp1250409.github.io/GPlugins/githubcompat.html
 Depiction: https://gp1250409.github.io/GPlugins/githubcompat.html
-Filename: ./GitHubCompat_1.0.1_iphoneos-arm64e-roothide.deb
-Size: 5040
-MD5sum: 7d0e56f24d834e0317fb1cb68562c65a
-SHA1: 49b9da5a47bf71c277ccaff9ee11985d43ecafea
-SHA256: fa71b838ecfc5ae651375fa68ed749c321a684e85a7b21af9e5bcb1818508f33
+Filename: ./GitHubCompat_1.0.2_iphoneos-arm64e-roothide.deb
+Size: 5056
+MD5sum: eb5414c67c307b2b9a832d89ff02faa1
+SHA1: e92dd4e10df73ff3f031acca337226a2c332eb60
+SHA256: ed6894667e4090cdc1389a3f9973ad2fbb1d163b6b01a6bbc726636375b2d00f
 
 Package: local.gp.cbguard443
 Name: CBGuard 443 (Experimental)
