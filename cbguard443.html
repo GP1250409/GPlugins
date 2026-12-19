@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBGuard 443 · GPlugins</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.65 system-ui;max-width:580px;margin:32px auto;padding:0 22px}small,a{color:#118a97}h1{margin:8px 0;line-height:1.25}h2{font-size:18px;margin-top:26px}code{overflow-wrap:anywhere}aside{border-left:3px solid #d98b2b;padding:0 14px}</style></head>
+<body><small>GPlugins / RootHide · arm64e</small>
+<h1>CBGuard 443</h1><p>0.1.0-1 · 实验版</p>
+<aside>仅适用于 iOS 16.6（20G75）、ElleKit 和 CarBridge 2.1.1。已在 iPhone 13 Pro 上确认 SpringBoard 加载和方法挂载，实际车机防崩效果尚未验证。</aside>
+<h2>防护范围</h2>
+<p>针对切换应用时可能触发的 SpringBoard 前台状态断言（SBAppViewController.m:443）。插件核对系统版本、两个镜像的 UUID、异常类型、文案和调用栈，只拦截匹配的异常。不包含或修改 CarBridge，不改应用白名单。</p>
+<p>本插件不修复场景状态，也不处理 CarBridge 2.0.15 的尺寸断言。仍可能出现画面卡住、黑屏或安全模式。不适用于普通 Rootless。</p>
+<h2>安装与回退</h2>
+<p>安装后手动注销一次（Respring）。若 120 秒内连续注销，保护机制可能跳过本次挂载。请在停车状态下测试。出现异常请在 Sileo 中卸载 CBGuard 443，再注销一次。</p>
+<p>包名：<code>local.gp.cbguard443</code></p>
+<p><a href="https://github.com/GP1250409/CBGuard/tree/7dff11df03fca7897faa8b257561630a724e9fe4">查看对应源码</a> · <a href="./">返回 GPlugins</a></p></body></html>
