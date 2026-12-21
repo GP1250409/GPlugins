@@ -2,12 +2,13 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
 <title>Snapper 3 全屏标记 · GPlugins</title>
 <style>body{font:16px/1.65 -apple-system,BlinkMacSystemFont,sans-serif;max-width:38rem;margin:2rem auto;padding:0 20px}h1{font-size:1.55rem;margin:.3em 0}h2{font-size:1.12rem;margin:1.6em 0 .3em}p{margin:.5em 0}small,footer{opacity:.75;font-size:.88rem}a{color:#078596}code{overflow-wrap:anywhere}footer{border-top:1px solid #8885;padding-top:1rem;margin-top:2rem}@media(prefers-color-scheme:dark){a{color:#55d4de}}</style>
-<body><small>GPlugins · RootHide · 1.0.1</small><h1>Snapper 3 全屏标记</h1>
-<p>为 Snapper 3 底部栏增加「全屏标记」按钮。按下截屏组合键后无需先自由裁剪，直接在底部栏点一次即可截取全屏并打开 Biaoji 标记编辑器。</p>
+<body><small>GPlugins · RootHide · 1.0.2</small><h1>Snapper 3 全屏标记</h1>
+<p>为 Snapper 3 底部栏增加「全屏标记」按钮并排在「截屏」之后（关闭按钮之前）。按下截屏组合键后无需先自由裁剪，直接在底部栏点一次即可截取全屏并打开 Biaoji 标记编辑器。</p>
 <h2>工作方式</h2>
-<p>零 Hook 独立扩展，仅注入 SpringBoard。通过 Snapper 3 原生插件接口注册为底部栏动作（<code>isBottomPlugin</code>），图标沿用 Biaoji 的 SF Symbols Light 样式，并可在「设置 → Snapper 3 → 操作管理」中单独开关。</p>
+<p>独立扩展，仅注入 SpringBoard。通过 Snapper 3 原生插件接口注册为底部栏动作（<code>isBottomPlugin</code>），图标沿用 Biaoji 的 SF Symbols Light 样式，并可在「设置 → Snapper 3 → 操作管理」中单独开关；同时在底栏布局前将「全屏标记」自动移到「截屏」之后（不影响自由裁剪操作栏）。</p>
 <p>正常模式下先隐藏 Snapper 3 裁剪遮罩，100ms 后抓取干净全屏画面并直接打开 Biaoji 编辑器，不关闭其他已悬浮的贴图；冻结模式下直接复用 Snapper 3 冻结帧，免重复截屏。未安装 Biaoji 时自动跳过注册。</p>
 <h2>更新记录</h2>
+<p>1.0.2：底部栏布局时自动将「全屏标记」排在「截屏」图标之后（即 <code>[长截图] [截屏] [全屏标记] [×]</code>），不影响自由裁剪栏与原有截屏行为。</p>
 <p>1.0.1：修复启动注册误用本地通知中心导致未能向 Snapper 3 注册的问题（改回与 Snapper 3 / Biaoji 一致的 Darwin 通知中心并增加幂等兜底）；同步修正回退关闭通知使用 Distributed Center。</p>
 <h2>安装与验证</h2>
 <p>仅适用于 RootHide（<code>iphoneos-arm64e</code>），依赖 Snapper 3、Biaoji（<code>cn.llld.biaoji</code>）、<code>rootless-compat</code> 及 ElleKit 或兼容加载器。不适用于普通 Rootless。包名：<code>com.gonepaul.snapper3fullmark</code>。</p>
