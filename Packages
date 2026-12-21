@@ -253,3 +253,21 @@ Size: 6136
 MD5sum: 9e19d407895fe8502c221d6edd07b5af
 SHA1: ecc2399cb0c5f804f8adc03f1b9741dcf01ee078
 SHA256: 0124b2c4269e99af025244f49e09f6c10d2d58fb1fa7ac601a2dd523cd6ce594
+
+Package: com.gonepaul.snapper3fullmark
+Name: Snapper 3 全屏标记
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Author: Paul Huang <GP1250409@users.noreply.github.com>
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, rootless-compat, com.jontelang.snapper3, cn.llld.biaoji
+Installed-Size: 72
+Description: 为 Snapper 3 底部栏增加「全屏标记」按钮，无需先自由裁剪即可一键全屏截屏并打开 Biaoji 标记编辑器（支持正常模式与冻结模式）。仅 RootHide。
+Homepage: https://gp1250409.github.io/GPlugins/snapper3-fullmark.html
+Depiction: https://gp1250409.github.io/GPlugins/snapper3-fullmark.html
+Filename: ./GPSnapperFullMark_1.0.0_iphoneos-arm64e-roothide.deb
+Size: 7620
+MD5sum: 6a202939766e440ca9fbc4381e65ec43
+SHA1: 37f372070ecb1f0fa3d7cc8dee6fa62c8e284d4e
+SHA256: fad468af7cdf1027ee70bfaebe5fe4dae79aab03fbc9bf0cc8b83d17f10b1177
