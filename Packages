@@ -271,3 +271,79 @@ Size: 9756
 MD5sum: 1ed966b53615575be297ffa95a6aa175
 SHA1: 84247a9802971a3ad1cf52aa29023f3f4c133505
 SHA256: 0e6b4d8ab2330f05a7a167e4853497312f85a26a4234b034b2356236130ff8df
+
+Package: cn.llld.biaoji.rootless
+Name: 截图标记 SF3 (Rootless · A12+)
+Version: 1.3-3sf3
+Architecture: iphoneos-arm64
+Author: 来了老弟 X: h_h_x_t
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, com.jontelang.snapper3
+Installed-Size: 193
+Description: Snapper 3 标记 1.3 非官方修改版。去除标记编辑器左上角信息按钮；SF Symbols Light、深色适配及 Hello 键盘侠 6.8.0-8 全屏/选区标记按钮。仅 A12 及以上 arm64e。Dopamine，未真机验收。
+Homepage: https://gp1250409.github.io/GPlugins/dopamine.html
+Depiction: https://gp1250409.github.io/GPlugins/dopamine.html
+Conflicts: cn.llld.biaoji
+Filename: ./Biaoji_1.3-3sf3_iphoneos-arm64-rootless.deb
+Size: 29604
+MD5sum: e5e1deed0419ba2d8f4ef62197a5af81
+SHA1: 5682a213c16cc9945e2871cbce3cd46ef86c21a2
+SHA256: 791192596ec082c61d1dd58d9a1cf715a6c987337822f122f17a596f08c6ee50
+
+Package: cc.gonepaul.githubcompat.rootless
+Name: GitHubCompat (Rootless · 双架构)
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Author: Paul Huang
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit | mobilesubstrate
+Installed-Size: 196
+Description: 为 iOS 16 Safari、MinisMod、Minis Bot、Chrome、Edge、Firefox 和 Brave 补齐 GitHub 仓库页所需的 WebKit 接口，处理登录后出现的前端 500 错误页。arm64 + arm64e。Dopamine，未真机验收。
+Homepage: https://gp1250409.github.io/GPlugins/dopamine.html
+Depiction: https://gp1250409.github.io/GPlugins/dopamine.html
+Conflicts: cc.gonepaul.githubcompat
+Filename: ./GitHubCompat_1.0.2_iphoneos-arm64-rootless.deb
+Size: 6896
+MD5sum: 1a27878f915e99a67122aeb66f2e9136
+SHA1: fb7f9cae34f34265d22e475ee66df2dd4c8c46b6
+SHA256: b9510dc7805f8348ac1cbe0e728abf46295bd87156a2f3a51714206c39bf0cae
+
+Package: local.gp.cbguard443.rootless
+Name: CBGuard 443 (Rootless · A12+)
+Version: 0.1.0-1
+Architecture: iphoneos-arm64
+Maintainer: GP1250409
+Section: Tweaks
+Depends: firmware (= 16.6), ellekit, com.leftyfl1p.carbridge13 (= 2.1.1)
+Description: CarBridge 2.1.1 的 SpringBoard 前台状态断言防护（实验版）。仅 A12 及以上 arm64e。Dopamine，未真机验收。仅 16.6 (20G75)，须匹配原镜像 UUID，其他镜像跳过。
+Homepage: https://gp1250409.github.io/GPlugins/dopamine.html
+Depiction: https://gp1250409.github.io/GPlugins/dopamine.html
+Conflicts: local.gp.cbguard443
+Installed-Size: 168
+Filename: ./CBGuard443_0.1.0-1_iphoneos-arm64-rootless.deb
+Size: 6676
+MD5sum: 7479de58a8e0c958ae806681f8f0bbac
+SHA1: d239bee8cee96fc7726cc59063a43e652b02b208
+SHA256: 1981f65251c16893251cdbea974b8ea05e62639d5afdb6a47afa922b2e001c7c
+
+Package: com.gonepaul.snapper3fullmark.rootless
+Name: Snapper 3 全屏标记 (Rootless · A12+)
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Author: Paul Huang <GP1250409@users.noreply.github.com>
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, com.jontelang.snapper3, cn.llld.biaoji.rootless (>= 1.3-3sf3)
+Installed-Size: 74
+Description: 为 Snapper 3 底部栏增加「全屏标记」按钮并固定排在「截屏」之后，无需先自由裁剪即可一键全屏截屏并打开 Biaoji 标记编辑器（支持正常模式与冻结模式）。仅 A12 及以上 arm64e。Dopamine，未真机验收。
+Homepage: https://gp1250409.github.io/GPlugins/dopamine.html
+Depiction: https://gp1250409.github.io/GPlugins/dopamine.html
+Conflicts: com.gonepaul.snapper3fullmark
+Filename: ./GPSnapperFullMark_1.0.3_iphoneos-arm64-rootless.deb
+Size: 10144
+MD5sum: e8eb98471f4e52990b15d8b8c0d266b2
+SHA1: 0e48c76fb11dc3a026053408373fba9d5b9950d8
+SHA256: 1a02b04afe92066ccf7e3fc844b7f396651e56047e42f764f79b6dba1ee9112e
+
