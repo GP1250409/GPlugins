@@ -3,22 +3,22 @@ Label: GPlugins
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Thu, 24 Dec 2026 08:22:05 GMT
+Date: Thu, 24 Dec 2026 08:29:15 GMT
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: GPlugins - Personal RootHide and Rootless tweak repository
 MD5Sum:
- f580e779fb869db14f7d350a1700ec1b 22121 Packages
- 301edb4c1cb3783bf102b26692103ffe 6215 Packages.gz
- 757c6ec6449faffe50f3dea391a701fb 6288 Packages.bz2
- 15ae080f78332667c2b937b10319ed1f 5664 Packages.xz
+ 136aa61d6a84b466e750c7397ff9f405 23068 Packages
+ 1063cc5852559f9b84f3ca03a489f7a0 6350 Packages.gz
+ 71797f6e6063e10325d6e7d5c206db81 6421 Packages.bz2
+ 5e278abe41e563cb2367efc730d9cebb 5772 Packages.xz
 SHA1:
- 3f916e340e71393ddd4b714c1b368df38c243242 22121 Packages
- 94b05fa7820c81f5ca5253437a2443e8d34485cb 6215 Packages.gz
- 53b03207f8773584cb421e428ce7a6d7bff15a27 6288 Packages.bz2
- bd3907821d9e3e46cc8eb71d0f9a35bbf05e56a5 5664 Packages.xz
+ f4917f257f90c861afe0cdf581f0073cc67641d1 23068 Packages
+ 17562ccbb00ac286871a3c59ced07bc4a86abbeb 6350 Packages.gz
+ 5791ff0d3d69e9587ad3e6df25eb9454ca97f7fc 6421 Packages.bz2
+ 126a0adf1418cf409f46a928d43e33c621d8082d 5772 Packages.xz
 SHA256:
- b35b1387c7a48bc78f1ffea0bebc948e246e3caa0f2146b512c2d4caf3a3e761 22121 Packages
- 261cad6bad103fb41fb851962a26e1a923f7139d02b4116cca26ed14df71c40f 6215 Packages.gz
- 03f05a05ce6aecc6ae60809c03cc6a821b539773d71f434b4cb6337e6d098f02 6288 Packages.bz2
- 1da7e2af86adfffe2ac67d4f13bbcacee17ec33ea9784e63c80cb2fc23d993bb 5664 Packages.xz
+ eb8990b115dd405b30ef52f4162d634cb09481f6bc739f08947e446de05625ab 23068 Packages
+ 923a45c2125b1e4863564077b324a47c3dafef6b0bd750995a18502f3783b7fa 6350 Packages.gz
+ 431eddf214f8f34e312c8374bf2dd6218c68ad7a925340b39685afff7759744e 6421 Packages.bz2
+ 7d876d19a923f08b7796bb42dff4a8ec3ae5311701df037e1c453d003e7e4cb7 5772 Packages.xz
