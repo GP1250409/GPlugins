@@ -423,3 +423,21 @@ MD5sum: 0d6a97d3f920c5be60ca8fab8086e6d9
 SHA1: 1b275fedc08b92a9ad6fc1a03aaa2a99cdc137c5
 SHA256: 44970fcb7e2d74222f764642b5f9179eccdb7caf122b0e2e316868880606c846
 
+Package: cc.gonepaul.ellekit-portloop-fix
+Name: ElleKit 1.2 portLoop 修复补丁 (arm64)
+Version: 1.2-1
+Architecture: iphoneos-arm64
+Maintainer: Paul
+Author: Paul (PR #72 binary patch for ElleKit 1.2)
+Section: System
+Depends: ellekit (= 1.2), cy+cpu.arm64, dpkg (>= 1.20)
+Installed-Size: 747
+Homepage: https://gp1250409.github.io/GPlugins/ellekit-portloop-fix.html
+Depiction: https://gp1250409.github.io/GPlugins/ellekit-portloop-fix.html
+Description: Fixes ElleKit 1.2 ExceptionHandler.portLoop recursive stack overflow and 384 KiB/hit heap leak (PR #72 equivalent) on A11/arm64 Dopamine Rootless. Verified on iPhone 8 Plus iOS 16.7.16 (20,000+ brk #1 hits, 0 crash, 0 memory growth). Uses dpkg-divert to preserve official 1.2 and auto-restore on removal.
+Filename: ./ElleKitPortLoopFix_1.2-1_iphoneos-arm64.deb
+Size: 199052
+MD5sum: dde9a5e14f66f98856b790f3eb97d07a
+SHA1: 4ffb31b106003d1d6027ba3eb27d85c5f8a3726f
+SHA256: ee83baad6377f34559707a0236210f1c228d03394f127e039637bcd8a9d3c514
+
