@@ -404,3 +404,22 @@ MD5sum: 49c027ee9d16ce75f74dfce2bd0b0634
 SHA1: f14ca8802e40a8f2fd5e339fd5ec7510ab72666d
 SHA256: 9e928ef756ee2815cd0a4ec717de229857ff757168fa44cde1910e24284f9b81
 
+Package: cn.llld.biaoji.rootless
+Name: 截图标记 SF3 (Rootless · arm64 + arm64e)
+Version: 1.3-4sf3~test3
+Architecture: iphoneos-arm64
+Author: Paul Huang (arm64); 来了老弟 X: h_h_x_t (original arm64e)
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate, com.jontelang.snapper3 (= 1.2.1)
+Installed-Size: 401
+Description: iOS 16 / Snapper 3 1.2.1 测试版。arm64 使用系统 Quick Look 标记，预览中点笔尖开始编辑，arm64e 保留原版。
+Homepage: https://gp1250409.github.io/GPlugins/dopamine.html
+Depiction: https://gp1250409.github.io/GPlugins/dopamine.html
+Conflicts: cn.llld.biaoji
+Filename: ./Biaoji_1.3-4sf3~test3_iphoneos-arm64.deb
+Size: 41528
+MD5sum: 0d6a97d3f920c5be60ca8fab8086e6d9
+SHA1: 1b275fedc08b92a9ad6fc1a03aaa2a99cdc137c5
+SHA256: 44970fcb7e2d74222f764642b5f9179eccdb7caf122b0e2e316868880606c846
+
