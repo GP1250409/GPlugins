@@ -347,3 +347,41 @@ MD5sum: e8eb98471f4e52990b15d8b8c0d266b2
 SHA1: 0e48c76fb11dc3a026053408373fba9d5b9950d8
 SHA256: 1a02b04afe92066ccf7e3fc844b7f396651e56047e42f764f79b6dba1ee9112e
 
+Package: cn.llld.biaoji.rootless
+Name: 截图标记 SF3 (Rootless · arm64 + arm64e)
+Version: 1.3-4sf3~test1
+Architecture: iphoneos-arm64
+Author: Paul Huang (arm64); 来了老弟 X: h_h_x_t (original arm64e)
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate, com.jontelang.snapper3 (= 1.2.1)
+Installed-Size: 401
+Description: iOS 16 / Snapper 3 1.2.1 测试版。arm64 为新编译适配版，arm64e 保留原版。
+Homepage: https://gp1250409.github.io/GPlugins/dopamine.html
+Depiction: https://gp1250409.github.io/GPlugins/dopamine.html
+Conflicts: cn.llld.biaoji
+Filename: ./Biaoji_1.3-4sf3~test1_iphoneos-arm64.deb
+Size: 42344
+MD5sum: 35d6c311d88068d78aab8d4293faad8b
+SHA1: de4023a2c0a54fd75c9aaf89acc71c1fde495483
+SHA256: 1b1501258eb2f3f8f5cee8eea06ff3eb5c770cc655ab77e527548269bf5607f0
+
+Package: com.gonepaul.snapper3fullmark.rootless
+Name: Snapper 3 全屏标记 (Rootless · arm64 + arm64e)
+Version: 1.0.4~test1
+Architecture: iphoneos-arm64
+Author: Paul Huang <GP1250409@users.noreply.github.com>
+Maintainer: Paul Huang <GP1250409@users.noreply.github.com>
+Section: Tweaks
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate, com.jontelang.snapper3 (= 1.2.1), cn.llld.biaoji.rootless (>= 1.3-4sf3~test1)
+Installed-Size: 170
+Description: iOS 16 / Snapper 3 1.2.1 测试版。arm64 为新编译适配版，arm64e 保留原版。
+Homepage: https://gp1250409.github.io/GPlugins/dopamine.html
+Depiction: https://gp1250409.github.io/GPlugins/dopamine.html
+Conflicts: com.gonepaul.snapper3fullmark
+Filename: ./GPSnapper_1.0.4~test1_iphoneos-arm64.deb
+Size: 13924
+MD5sum: 85ce336821875a5eab6ee02f6740b709
+SHA1: e6bd06dee270316fc2a568d013666d5955686fad
+SHA256: deaf89dae6be5a159d18fe86ec1d74a4d55216685124ebb8b5b411fe88b5acca
+
