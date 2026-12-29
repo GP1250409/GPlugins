@@ -536,3 +536,22 @@ MD5sum: 95338d97981a29ddde1f46bd7761229a
 SHA1: 7f9ef2c3c128dc78e91861888980ca1eaf47d8e2
 SHA256: 20bb58dc5816dee7d0a6f947fbc0074777b24cf69c981e94aba116671143c0d4
 
+Package: cc.gonepaul.reprovision-gsafix
+Name: ReProvision GSA 修复补丁 (Rootless)
+Version: 1.1.0-1
+Architecture: iphoneos-arm64
+Maintainer: Paul
+Author: Paul (aligned with iloader 2.4.8 / isideload 1.0.2)
+Section: Tweaks
+Depends: ellekit | mobilesubstrate, ldid
+Enhances: com.yourepo.b4db1r3r3p0.reprovisionrebornagain
+Installed-Size: 73
+Homepage: https://gp1250409.github.io/GPlugins/reprovision-gsafix.html
+Depiction: https://gp1250409.github.io/GPlugins/reprovision-gsafix.html
+Description: Fixes ReProvision Reborn Again 0.8.6 on iOS 16 Rootless: (1) Apple Dec 2026 GrandSlam/MidService auth errors (-20970/-29004/-1005); (2) Add IPA file picker failing on no-container jailbreak apps (with local staging so original IPAs are preserved); (3) Auto-enables Wi-Fi & Cellular permission on China mainland iOS after rejailbreak/update. Injects strictly into jp.soh.reprovision.ios. Verified on iPhone 8 Plus iOS 16.7.16.
+Filename: ./ReProvisionGSAFix_1.1.0-1_iphoneos-arm64.deb
+Size: 11028
+MD5sum: 10ae8cf41d8c78d10290cfceedb0bb85
+SHA1: 13b7b7a0fc756febb9b3d1c7dbbba8a3b145694d
+SHA256: 852efae59cdbb745d294a9b4fa1cbc3f60d570f81e7cf1dec76a39ab6f2b8ebb
+
