@@ -517,3 +517,22 @@ MD5sum: 4670b7b581ea39a66c5ef5f5f675988d
 SHA1: 1d2c7eef8f5e6548e99a8a3e48a1a6d92b5b1c42
 SHA256: 0679628d6423c5ed67638c87dbcec42ebd4dfc806b37466ab3b10a8fb2ed9d18
 
+Package: cc.gonepaul.reprovision-gsafix
+Name: ReProvision GSA 修复补丁 (Rootless)
+Version: 1.0.0-1
+Architecture: iphoneos-arm64
+Maintainer: Paul
+Author: Paul (aligned with iloader 2.4.8 / isideload 1.0.2)
+Section: Tweaks
+Depends: ellekit | mobilesubstrate
+Enhances: com.yourepo.b4db1r3r3p0.reprovisionrebornagain
+Installed-Size: 70
+Homepage: https://gp1250409.github.io/GPlugins/reprovision-gsafix.html
+Depiction: https://gp1250409.github.io/GPlugins/reprovision-gsafix.html
+Description: Fixes ReProvision Reborn Again 0.8.6 Apple ID login errors (-20970 / -29004 / -1005) after Apple's Dec 2026 GrandSlam changes by aligning GSA & MidService headers with iloader 2.4.8 (isideload 1.0.2). Injects strictly into jp.soh.reprovision.ios. Verified on iPhone 8 Plus iOS 16.7.16 Dopamine Rootless.
+Filename: ./ReProvisionGSAFix_1.0.0-1_iphoneos-arm64.deb
+Size: 6244
+MD5sum: 95338d97981a29ddde1f46bd7761229a
+SHA1: 7f9ef2c3c128dc78e91861888980ca1eaf47d8e2
+SHA256: 20bb58dc5816dee7d0a6f947fbc0074777b24cf69c981e94aba116671143c0d4
+
