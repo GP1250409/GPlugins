@@ -579,3 +579,21 @@ MD5sum: 52bb902342fedbc7a3459dda012bdb69
 SHA1: f9b823b6c5850feddafc244b55441945025d17a5
 SHA256: 0fdda1010561a1f23c9bb874625ef70d2c5f54858499fd1aa9f131ae1a3dccf1
 
+Package: cc.gonepaul.gemini-ios16-fix
+Name: Gemini iOS 16 修复补丁 (Rootless)
+Version: 1.0.0-1
+Architecture: iphoneos-arm64
+Maintainer: Paul
+Author: Paul
+Section: Tweaks
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate
+Installed-Size: 88
+Homepage: https://apt.gpnet.cc.cd/gemini-ios16-fix.html
+Depiction: https://apt.gpnet.cc.cd/gemini-ios16-fix.html
+Description: Fixes Google Gemini on iOS 16 Rootless (A11 / Encore Lite): (1) Live mode silent audio by filling Opus AVAudioConverter mFramesPerPacket=480 (20 ms) to avoid iOS 16 kAudioCodecBadDataError ('bada'); (2) NeuralGradient dynamic background tile corruption on A11 by compiling all 13 core shaders natively as MSL 3.0 on-device. Injects strictly into com.google.gemini. Verified on iPhone 8 Plus iOS 16.7.16.
+Filename: ./GeminiIOS16Fix_1.0.0-1_iphoneos-arm64.deb
+Size: 9396
+MD5sum: 668d24697fdb2c479f51426203be166f
+SHA1: 401ae81039f365f131c35cb12e74bbe37ca4a8fd
+SHA256: 8f901dbc3c77dc47a2cd0758b81c38ac479abe4402ca4c23a0c8e5cdffdd3844
+
