@@ -608,10 +608,10 @@ Depends: firmware (>= 16.0), ellekit | mobilesubstrate
 Installed-Size: 71
 Homepage: https://apt.gpnet.cc.cd/chatgpt-ios16-fix.html
 Depiction: https://apt.gpnet.cc.cd/chatgpt-ios16-fix.html
-Description: Experimental iOS 16 Rootless audio fix for ChatGPT (com.openai.chat): fills Opus AVAudioConverter mFramesPerPacket=round(sampleRate*0.02) when 0, working around iOS 16 AudioToolbox kAudioCodecBadDataError ('bada') that can cause silent playback. Injects strictly into com.openai.chat.
+Description: iOS 16 Rootless audio fix for ChatGPT (com.openai.chat): fills Opus AVAudioConverter mFramesPerPacket=round(sampleRate*0.02) when 0, working around iOS 16 AudioToolbox kAudioCodecBadDataError ('bada') that can cause silent playback. Injects strictly into com.openai.chat. Verified on iPhone 8 Plus iOS 16.7.16.
 Filename: ./ChatGPTIOS16Fix_1.0.0-1_iphoneos-arm64.deb
-Size: 3564
-MD5sum: 9a33f722399d0ef231f70a844f27892e
-SHA1: fed4443e9ea4ed168b218caeec9cb7becb6dd8f5
-SHA256: 3ad2706072b2caa56594e61ac3be8b0a27b8dd3b1d40a67933ad5978ece8432b
+Size: 3588
+MD5sum: 8d665116e355de5fe96ad269cdcb72d8
+SHA1: 37ac0a4c66f8d4e2d1a29434f724b4f725613dfe
+SHA256: e61018670f7fd8c796f7c8b7425c0752926a962e66ba92e2fe3755da968a8ddf
 
